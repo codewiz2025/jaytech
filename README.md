@@ -1,5 +1,7 @@
 # JayTech Digitals website
 
+Official JayTech Digitals landing page.
+
 ## Run locally
 
 Requires Node.js 20 or newer. From this folder, run:
