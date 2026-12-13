@@ -1,6 +1,6 @@
 # JayTech Digitals website
 
-Official JayTech Digitals landing page.
+JayTech Digitals Official Landing Page.
 
 ## Run locally
 
