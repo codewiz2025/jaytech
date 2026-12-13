@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7faff"><link rel="icon" type="image/png" href="assets/jaytech-logo.png"><link rel="apple-touch-icon" href="assets/jaytech-logo.png">
+    <meta name="description" content="Tell JayTech Digitals about your website, app, branding or digital project.">
+    <title>Start a Project — JayTech Digitals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=10">
+    <script src="script.js?v=11" defer></script><script src="chat.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header"><nav class="nav-shell" aria-label="Main navigation"><a class="brand" href="index.html" aria-label="JayTech Digitals home"><img class="brand-logo" src="assets/jaytech-logo.png" alt=""><span class="brand-name">JayTech<span>Digitals</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu"><span></span><span></span></button><div class="nav-links" id="primary-menu"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a class="nav-cta active" aria-current="page" href="enquiry.html">Make an enquiry <span aria-hidden="true">↗</span></a></div></nav></header>
+    <main id="main">
+      <section class="page-hero section-wrap reveal"><p class="eyebrow">Let’s build something good</p><h1>Tell us what<br>you’re <span>imagining.</span></h1><p>A few details are enough to get started. We’ll follow up with a clear plan and the next steps.</p></section>
+      <section class="section-wrap enquiry-layout">
+        <div class="enquiry-aside reveal"><p class="eyebrow">What happens next?</p><h2>Easy from<br>here.</h2><div class="enquiry-step"><span>01</span><p><strong>We read your brief</strong><small>We’ll get back to you as soon as we can.</small></p></div><div class="enquiry-step"><span>02</span><p><strong>We talk through the details</strong><small>Goals, timelines and the right approach.</small></p></div><div class="enquiry-step"><span>03</span><p><strong>You get a clear proposal</strong><small>Scope, next steps and a plan that fits.</small></p></div><p class="enquiry-note">Prefer a quick chat? <a href="https://wa.me/2348164584620">Message us on WhatsApp ↗</a></p></div>
+        <form class="enquiry-form reveal" id="enquiry-form">
+          <h2>Project enquiry</h2><p class="form-intro">Fields marked with * are required.</p>
+          <div class="form-row form-row-three"><label>Your name *<input name="name" autocomplete="name" required maxlength="100" placeholder="e.g. Alex Johnson"></label><label>Email address *<input type="email" name="email" autocomplete="email" required maxlength="160" placeholder="you@example.com"></label><label>Phone number *<input type="tel" name="phone" autocomplete="tel" required minlength="7" maxlength="30" placeholder="+234 800 000 0000"></label></div>
+          <fieldset class="audience-options"><legend>Who are you enquiring for? *</legend><div class="radio-options"><label><input type="radio" name="audience" value="school" required> A school</label><label><input type="radio" name="audience" value="organization"> An organisation</label><label><input type="radio" name="audience" value="personal"> Personal / other</label></div></fieldset>
+          <div class="form-row conditional-field" id="business-field" hidden><label for="business-name">School or organisation name *<input id="business-name" name="business" autocomplete="organization" maxlength="120" placeholder="Enter the name"></label></div>
+          <div class="form-row"><label>What do you need? *<select name="service" id="service-select" required><option value="">Choose a service</option><option>Website Design & Development</option><option>Web App Development</option><option>Mobile App Development</option><option>Graphic Design & Branding</option><option>Digital Marketing & SEO</option><option>Payments & API Integration</option><option>AI Chatbots & Automation</option><option>Hosting, Support & Maintenance</option><option>Something else</option></select></label><label>Ideal timeline *<select name="timeline" id="timeline-select" required><option value="">Choose a timeline</option><option>Within a week</option><option>Within two weeks</option><option>Within a month</option><option>1–3 months</option><option>3+ months</option><option>Flexible</option><option>Specific date</option></select></label></div>
+          <div class="form-row"><label>Approximate budget *<select name="budget" required><option value="">Choose a budget</option><option>Below ₦30,000</option><option>Below ₦50,000</option><option>₦75,000+</option><option>₦100,000+</option><option>₦500,000+</option><option>Prefer to discuss</option></select></label><div class="date-field" id="date-field" hidden><label for="preferred-date">Preferred date *<input type="date" name="preferredDate" id="preferred-date"></label></div></div>
+          <label>Tell us a little about your project *<textarea name="details" required minlength="20" maxlength="3000" rows="6" placeholder="What are you looking to build, and what would make it a success?"></textarea></label>
+          <p class="form-notice" id="form-notice" role="status">Submitting sends your enquiry through Resend to the JayTech team. We’ll reply to the email address you provide.</p>
+          <button class="button button-primary" type="submit">Send my enquiry <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+      <dialog class="enquiry-success-dialog" id="enquiry-success-dialog" aria-labelledby="success-title">
+        <form method="dialog"><button class="dialog-close" aria-label="Close confirmation">×</button></form>
+        <span class="success-check" aria-hidden="true">✓</span>
+        <p class="eyebrow">Enquiry received</p>
+        <h2 id="success-title">Your enquiry has been received by JayTech</h2>
+        <p>We’ll get back to you shortly.</p>
+        <p class="confirmation-email-note" id="confirmation-email-note">A confirmation email is on its way to your inbox.</p>
+        <form method="dialog"><button class="button button-primary">Done</button></form>
+      </dialog>
+    </main>
+    <footer class="site-footer"><div class="section-wrap footer-main"><a class="brand footer-brand" href="index.html"><img class="brand-logo" src="assets/jaytech-logo.png" alt=""><span class="brand-name">JayTech<span>Digitals</span></span></a><p>Thoughtful digital work<br>for a world that keeps moving.</p><div class="footer-nav"><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a><a href="enquiry.html">Enquiry</a></div></div><div class="section-wrap footer-bottom"><span>© <span id="year"></span> JayTech Digitals. All rights reserved.</span><span>Made with care in Abuja, Nigeria <b>✳</b></span></div></footer><div class="chat-widget" data-chat-widget></div>
+  </body>
+</html>
