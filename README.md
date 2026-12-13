@@ -37,7 +37,7 @@ The site is configured to run its chat and enquiry APIs as Netlify Functions. Th
 
 1. Push this project to a GitHub repository. Do not include your real `.env` file or API keys; `.env` is ignored by Git.
 2. In Netlify, choose **Add new site → Import an existing project**, connect GitHub, and select the repository.
-3. Keep the build command empty and the publish directory set to `.`. The included `netlify.toml` configures the functions directory and API redirects.
+3. Use the build command and publish directory in `netlify.toml`. The `npm run build` command checks the JavaScript syntax; the site itself is static and is published from `.`. Do not use a Next.js build command.
 4. In the Netlify site settings, open **Environment variables** and add these for the **Functions** runtime:
 
    | Variable | Required | Value |

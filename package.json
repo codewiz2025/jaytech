@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build": "node --check script.js && node --check chat.js && node --check server.mjs && node --check netlify/functions/_shared.mjs && node --check netlify/functions/chat.mjs && node --check netlify/functions/enquiry.mjs",
     "start": "node server.mjs"
   },
   "engines": {
